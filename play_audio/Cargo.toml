@@ -1,0 +1,19 @@
+[package]
+name = "play_audio"
+version = "0.1.0"
+edition = "2024"
+description = "Text-to-speech generator using Google Gemini API"
+license = "MIT"
+repository = "https://github.com/yourusername/naoko_tools"
+authors = ["Naoko Tools Contributors"]
+keywords = ["tts", "text-to-speech", "audio", "gemini"]
+categories = ["multimedia::audio", "accessibility"]
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.11", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+dotenv = "0.15"
+base64 = "0.21"

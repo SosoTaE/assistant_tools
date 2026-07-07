@@ -1,0 +1,17 @@
+[package]
+name = "email_sender"
+version = "0.1.0"
+edition = "2024"
+description = "SMTP email client with keyring-secured credentials"
+license = "MIT"
+repository = "https://github.com/yourusername/naoko_tools"
+authors = ["Naoko Tools Contributors"]
+keywords = ["email", "smtp", "mail", "keyring"]
+categories = ["email", "command-line-utilities"]
+
+[dependencies]
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+lettre = "0.10.0"
+anyhow = "1.0.101"
+keyring = { version = "3", features = ["sync-secret-service"] }

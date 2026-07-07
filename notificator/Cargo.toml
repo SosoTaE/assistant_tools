@@ -1,0 +1,15 @@
+[package]
+name = "notificator"
+version = "0.1.0"
+edition = "2024"
+description = "Native Linux desktop notification sender via D-Bus"
+license = "MIT"
+repository = "https://github.com/yourusername/naoko_tools"
+authors = ["Naoko Tools Contributors"]
+keywords = ["notification", "desktop", "dbus", "linux"]
+categories = ["os::linux-apis", "command-line-utilities"]
+
+[dependencies]
+notify-rust = "4.11"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

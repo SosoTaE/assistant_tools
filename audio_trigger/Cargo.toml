@@ -1,0 +1,20 @@
+[package]
+name = "audio_trigger"
+version = "0.1.0"
+edition = "2024"
+description = "Voice command system using Google Gemini for speech-to-text transcription"
+license = "MIT"
+repository = "https://github.com/yourusername/naoko_tools"
+authors = ["Naoko Tools Contributors"]
+keywords = ["speech-to-text", "voice", "gemini", "transcription"]
+categories = ["multimedia::audio"]
+
+[dependencies]
+tokio = { version = "1.0", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "multipart"] }
+anyhow = "1.0"
+serde_json = "1.0"
+dotenv = "0.15.0"
+base64 = "0.22.1"
+vosk = "0.3.1"
+hound = "3.5"

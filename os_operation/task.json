@@ -1,0 +1,5 @@
+{
+  "action": "write",
+  "path": "/home/sosotae/Downloads/naoko_test.txt",
+  "content": "Hello! Naoko's file manager successfully wrote this file."
+}

@@ -1,0 +1,15 @@
+[package]
+name = "email_account_saver"
+version = "0.1.0"
+edition = "2024"
+description = "Securely store email passwords in system keyring using Linux Secret Service"
+license = "MIT"
+repository = "https://github.com/yourusername/naoko_tools"
+authors = ["Naoko Tools Contributors"]
+keywords = ["password", "keyring", "security", "email"]
+categories = ["command-line-utilities", "authentication"]
+
+[dependencies]
+anyhow = "1.0.101"
+keyring = { version = "3", features = ["sync-secret-service"] }
+inquire = "0.9.3"

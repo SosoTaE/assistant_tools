@@ -1,0 +1,72 @@
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+
+# Environment variables & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+naoko_emails.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+dist/
+build/
+bin/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS specific
+Thumbs.db
+.Spotlight-V100
+.Trashes
+
+# Test files (keep task.json examples)
+# task.json
+
+# Sensitive configuration
+mail_data.json
+mail_data_2.json
+credentials.json
+config.json
+
+# Docker
+.docker/
+
+# Compiled binaries (keep source, ignore compiled)
+password
+automorphic
+email_listener

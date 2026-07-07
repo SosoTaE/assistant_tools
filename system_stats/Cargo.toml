@@ -1,0 +1,16 @@
+[package]
+name = "system_stats"
+version = "0.1.0"
+edition = "2024"
+description = "Real-time system information reporter with colored output"
+license = "MIT"
+repository = "https://github.com/yourusername/naoko_tools"
+authors = ["Naoko Tools Contributors"]
+keywords = ["system", "monitoring", "stats", "performance"]
+categories = ["command-line-utilities", "os"]
+
+[dependencies]
+sysinfo = "0.30"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+colored = "2.1"

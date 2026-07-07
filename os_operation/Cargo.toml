@@ -1,0 +1,15 @@
+[package]
+name = "os_operation"
+version = "0.1.0"
+edition = "2024"
+description = "File system operations handler with read/write/delete/search capabilities"
+license = "MIT"
+repository = "https://github.com/yourusername/naoko_tools"
+authors = ["Naoko Tools Contributors"]
+keywords = ["filesystem", "files", "search", "cli"]
+categories = ["filesystem", "command-line-utilities"]
+
+[dependencies]
+serde = { version = "1.0.228", features = ["derive"] }
+walkdir = "2.5.0"
+serde_json = "1.0.149"

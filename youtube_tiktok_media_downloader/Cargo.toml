@@ -1,0 +1,14 @@
+[package]
+name = "youtube_tiktok_media_downloader"
+version = "0.1.0"
+edition = "2024"
+description = "Video/audio download wrapper around yt-dlp for YouTube, TikTok, and more"
+license = "MIT"
+repository = "https://github.com/yourusername/naoko_tools"
+authors = ["Naoko Tools Contributors"]
+keywords = ["youtube", "tiktok", "download", "video", "audio"]
+categories = ["multimedia::video", "command-line-utilities"]
+
+[dependencies]
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"

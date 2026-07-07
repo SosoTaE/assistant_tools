@@ -1,0 +1,16 @@
+[package]
+name = "web_fetcher"
+version = "0.1.0"
+edition = "2024"
+description = "HTTP client for API interactions and web requests"
+license = "MIT"
+repository = "https://github.com/yourusername/naoko_tools"
+authors = ["Naoko Tools Contributors"]
+keywords = ["http", "client", "api", "web"]
+categories = ["web-programming::http-client", "command-line-utilities"]
+
+[dependencies]
+serde = { version = "1.0.228", features = ["derive"] }
+reqwest = "0.13.2"
+tokio = { version = "1.0", features = ["full"] }
+serde_json = "1.0.149"
